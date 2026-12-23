@@ -1,0 +1,6 @@
+interface:
+  display_name: "Add a Task"
+  short_description: "Turn one repeat task into a new skill"
+  default_prompt: "Use $add-task to turn a repeat task into a skill."
+policy:
+  allow_implicit_invocation: true

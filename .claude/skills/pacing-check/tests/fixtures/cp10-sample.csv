@@ -1,0 +1,91 @@
+day,date,weekday,unit,standard,instructional_minutes,notes
+1,2027-01-19,Tue,Course intro & Python career pathways,1.00,90,
+2,2027-01-20,Wed,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+3,2027-01-21,Thu,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+4,2027-01-22,Fri,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+5,2027-01-25,Mon,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+6,2027-01-26,Tue,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+7,2027-01-27,Wed,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+8,2027-01-28,Thu,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+9,2027-01-29,Fri,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+10,2027-02-01,Mon,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+11,2027-02-02,Tue,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+12,2027-02-03,Wed,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,
+13,2027-02-04,Thu,Snow day (no class),,0,Lost instructional day
+14,2027-02-05,Fri,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+15,2027-02-08,Mon,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+16,2027-02-09,Tue,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+17,2027-02-10,Wed,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+18,2027-02-11,Thu,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+19,2027-02-12,Fri,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+20,2027-02-16,Tue,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+21,2027-02-17,Wed,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+22,2027-02-18,Thu,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+23,2027-02-19,Fri,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+24,2027-02-22,Mon,"Unit 1: Python fundamentals (setup, print, variables, types, operators, input)",3.00,90,Ran long: reteaching variables/types after quiz
+25,2027-02-23,Tue,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+26,2027-02-24,Wed,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+27,2027-02-25,Thu,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+28,2027-02-26,Fri,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+29,2027-03-01,Mon,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+30,2027-03-02,Tue,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+31,2027-03-03,Wed,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+32,2027-03-04,Thu,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+33,2027-03-05,Fri,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+34,2027-03-08,Mon,"Unit 2: Conditionals (if/elif/else, boolean logic)",4.00,90,
+35,2027-03-09,Tue,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+36,2027-03-10,Wed,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+37,2027-03-11,Thu,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+38,2027-03-12,Fri,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+39,2027-03-15,Mon,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+40,2027-03-16,Tue,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+41,2027-03-17,Wed,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+42,2027-03-18,Thu,Snow day (no class),,0,Lost instructional day
+43,2027-03-19,Fri,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+44,2027-03-22,Mon,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+45,2027-03-23,Tue,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+46,2027-03-24,Wed,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+47,2027-03-25,Thu,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+48,2027-04-05,Mon,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+49,2027-04-06,Tue,"Unit 3: Loops (while, for, range, nested loops)",4.00,90,
+50,2027-04-07,Wed,Unit 4: Mid-semester project (games with loops & conditionals),4.00,90,
+51,2027-04-08,Thu,Unit 4: Mid-semester project (games with loops & conditionals),4.00,90,
+52,2027-04-09,Fri,Unit 4: Mid-semester project (games with loops & conditionals),4.00,90,
+53,2027-04-12,Mon,Unit 4: Mid-semester project (games with loops & conditionals),4.00,90,
+54,2027-04-13,Tue,Schoolwide testing / assembly,,0,Class shortened to homeroom
+55,2027-04-14,Wed,Unit 5: Strings & lists,5.00,90,
+56,2027-04-15,Thu,Unit 5: Strings & lists,5.00,90,
+57,2027-04-16,Fri,Unit 5: Strings & lists,5.00,90,
+58,2027-04-19,Mon,Unit 5: Strings & lists,5.00,90,
+59,2027-04-20,Tue,Unit 5: Strings & lists,5.00,90,
+60,2027-04-21,Wed,Unit 5: Strings & lists,5.00,90,
+61,2027-04-22,Thu,Unit 5: Strings & lists,5.00,90,
+62,2027-04-23,Fri,Unit 5: Strings & lists,5.00,90,
+63,2027-04-26,Mon,Unit 5: Strings & lists,5.00,90,
+64,2027-04-27,Tue,Unit 5: Strings & lists,5.00,90,
+65,2027-04-28,Wed,Unit 6: Tuples & dictionaries,5.00,90,
+66,2027-04-29,Thu,Unit 6: Tuples & dictionaries,5.00,90,
+67,2027-04-30,Fri,Unit 6: Tuples & dictionaries,5.00,90,
+68,2027-05-03,Mon,Unit 6: Tuples & dictionaries,5.00,90,
+69,2027-05-04,Tue,Unit 6: Tuples & dictionaries,5.00,90,
+70,2027-05-05,Wed,Unit 6: Tuples & dictionaries,5.00,90,
+71,2027-05-06,Thu,Unit 6: Tuples & dictionaries,5.00,90,
+72,2027-05-07,Fri,Unit 6: Tuples & dictionaries,5.00,90,
+73,2027-05-10,Mon,Unit 7: Functions,6.00,90,Compressed
+74,2027-05-11,Tue,Unit 7: Functions,6.00,90,Compressed
+75,2027-05-12,Wed,Unit 7: Functions,6.00,90,Compressed
+76,2027-05-13,Thu,Unit 7: Functions,6.00,90,Compressed
+77,2027-05-14,Fri,Unit 7: Functions,6.00,90,Compressed
+78,2027-05-17,Mon,Unit 7: Functions,6.00,90,Compressed
+79,2027-05-18,Tue,Unit 7: Functions,6.00,90,Compressed
+80,2027-05-19,Wed,Unit 7: Functions,6.00,90,Compressed
+81,2027-05-20,Thu,Unit 8: Exceptions (try/except),6.00,90,Compressed
+82,2027-05-21,Fri,Unit 8: Exceptions (try/except),6.00,90,Compressed
+83,2027-05-24,Mon,Unit 8: Exceptions (try/except),6.00,90,Compressed
+84,2027-05-25,Tue,Unit 8: Exceptions (try/except),6.00,90,Compressed
+85,2027-05-26,Wed,Employability skills: resume & mock interview,2.00,90,
+86,2027-05-27,Thu,PCEP review,,0,"Mixed review, not tied to one standard"
+87,2027-05-28,Fri,PCEP review,,0,"Mixed review, not tied to one standard"
+88,2027-06-01,Tue,PCEP exam,,0,Credential exam day
+89,2027-06-02,Wed,CTE state post-assessment,,0,100-item EOC
+90,2027-06-03,Thu,CTE state post-assessment,,0,100-item EOC

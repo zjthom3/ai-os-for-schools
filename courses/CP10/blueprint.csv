@@ -1,0 +1,27 @@
+﻿"2026-2027 Course Standards"
+"CP10 - Python Programming I Honors"
+"Course Type: Adapted"
+
+"Course Outcomes:"
+"1. Use control structures to create decision-making and iterative programs."
+"2. Apply flow mechanisms in Python to make decisions and construct loops in programs."
+"3. Work with Python data types and collections to store and manage information."
+"4. Write and use functions to organize and reuse code."
+"5. Handle basic errors to improve program reliability."
+
+"Standard/Objective Number",Standard/Objective,"Course Weight","RBT Designation"
+1.00,"Understand the career pathway and career opportunities in the Python Programming (PYPR) pathway.",5%,"B2 Understand Conceptual"
+2.00,"Understand durable employability skills.",5%,"C2 Understand Procedural"
+3.00,"Understand computer programming and python fundamentals.",15%,"B2 Understand Conceptual"
+4.00,"Apply procedures for control flow, conditional blocks and loops.",27%,"C3 Apply Procedural"
+5.00,"Apply procedures for tuples, dictionaries, lists, and strings.",22%,"C3 Apply Procedural"
+6.00,"Apply processes for functions and exceptions handling.",26%,"C3 Apply Procedural"
+
+
+
+
+"Column information"
+"Standard/Objective Number: The essential standard is denoted by the digits before the dot; objectives/indicators are indicated by the final 2 digits."
+"Standard/Objective: Essential standard and specific objective/indicator statements per essential standard. Each essential standard statement or specific objective/indicator begins with an action verb and makes a complete sentence when combined with The learner will be able to... Outcome behavior in each essential standard or objective/indicator statement is denoted by the verb plus its object."
+"Course Weight: Shows the relative importance of each essential standard or objective/indicator. Course weight is used to help determine the percentage of total class time that is spent on each objective/indicator."
+"RBT Designation: Classification of outcome behavior in essential standards and indicator statements in Dimensions according to the Revised Bloom's Taxonomy:Cognitive Process Dimension: 1 Remember, 2 Understand, 3 Apply, 4 Analyze, 5 Evaluate, 6 Create.Knowledge Dimension: A Factual Knowledge, B Conceptual Knowledge, C Procedural Knowledge."

@@ -1,0 +1,6 @@
+{
+  "code": "CP10", "title": "Python Programming I Honors", "state": "NC",
+  "course_hours": {"block": 135, "regular": 150},
+  "labels": {"1.00": "Career pathway", "2.00": "Employability skills", "3.00": "Python fundamentals",
+             "4.00": "Control flow & loops", "5.00": "Tuples, dicts, lists, strings", "6.00": "Functions & exceptions"}
+}

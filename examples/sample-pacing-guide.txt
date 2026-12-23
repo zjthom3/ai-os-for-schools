@@ -1,0 +1,23 @@
+Python Programming I - Spring 2027 Pacing (Rivera, block, 90 min every day)
+First day Tue Jan 19, last day Thu Jun 3
+
+Jan 19            Course intro + Python jobs/careers (1 day)
+Jan 20 - Feb 22   Unit 1 Python basics - setup, print, variables, data types, operators, input
+                  ** ran long, reteaching variables + types after the quiz **
+                  snow day Thu Feb 4 - no class
+                  Feb 15 no school (teacher workday)
+Feb 23 - Mar 8    Unit 2 Conditionals - if/elif/else, boolean logic (10 days)
+Mar 9 - Apr 6     Unit 3 Loops - while, for, range, nested (14 days)
+                  snow day Thu Mar 18
+                  Mar 26 Good Friday, Mar 29 - Apr 2 spring break
+Apr 7 - Apr 12    Unit 4 project - games w/ loops + conditionals (4 days)
+Apr 13            schoolwide testing / assembly - no class
+Apr 14 - Apr 27   Unit 5 Strings & lists (10 days)
+Apr 28 - May 7    Unit 6 Tuples & dictionaries (8 days)
+May 10 - May 19   Unit 7 Functions (8 days)
+May 20 - May 25   Unit 8 Exceptions / try-except (4 days)
+May 26            resume + mock interviews (1 day)
+May 27 - 28       PCEP review (2 days)
+May 31            Memorial Day - no school
+Jun 1             PCEP exam
+Jun 2 - 3         CTE state post test (2 days)

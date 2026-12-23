@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pacing Check"
+  short_description: "Check pacing against the state blueprint"
+  default_prompt: "Use $pacing-check to see if I'm on pace."
+policy:
+  allow_implicit_invocation: true
